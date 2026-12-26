@@ -1,0 +1,24 @@
+server:
+  port: 8099
+  # servlet:
+  #   context-path: /page
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/golang_blog?characterEncoding=UTF-8&useSSL=false&serverTimezone=GMT%2b8&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+  mvc:
+    servlet:
+      load-on-startup: 1
+# noinspection SpringBootApplicationProperties
+mybatis:
+  mapper-locations: classpath:mapping/*Mapper.xml
+  type-aliases-package: com.ai.demo.demo1.VO
+  configuration.map-underscore-to-camel-case: true
+logging:
+  level:
+    com:
+      sac:
+        demo:
+          mapper : debug

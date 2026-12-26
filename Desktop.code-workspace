@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../../Desktop"
+		},
+		{
+			"name": "code_java",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"python-envs.defaultEnvManager": "ms-python.python:system",
+		"java.debug.settings.onBuildFailureProceed": true,
+		"java.configuration.updateBuildConfiguration": "automatic",
+		"java.compile.nullAnalysis.mode": "automatic"
+	}
+}
